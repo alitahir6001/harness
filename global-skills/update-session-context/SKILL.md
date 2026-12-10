@@ -6,14 +6,13 @@ disable-model-invocation: true
 
 # update-session-context
 
-Rewrite `.ai/handoff.md` from **this session's** work so a cold session can resume. Manual and side-effecting. Run it at a task boundary or around 50% context — not after every task, and not only at the bitter end.
+Rewrite `.ai/handoff.md` from **this session's** work so a cold session can resume. Manual and side-effecting. Run it at a task boundary or when the session has run long — not after every task, and not only at the bitter end.
 
 ## Precondition
 - If `.ai/` doesn't exist, stop and tell the user to run `create-session-context` first.
 
 ## How to write
 - **Write files directly.** After writing, give only a 2–4 line summary of what changed per file. Do NOT echo full file contents back into the conversation.
-- **Respect line caps.** If a file would exceed its cap, condense or prune older low-value content rather than blow the cap.
 
 ## What to write
 
@@ -50,7 +49,7 @@ Measured across 56 past wrap-ups: `CLAUDE.md` was edited **109 times** against a
 
 ## When to run
 
-**At a task boundary or around 50% context — not at session end.** Measured: wrap-ups in light sessions cost ~5,700 output tokens versus ~11,200 in heavy ones, and the gap survives controlling for how much work the session contained. A wrap-up written while you can still see the work is also more accurate than one reconstructed from a 275k-token session.
+**At a task boundary or when the session has run long — not at session end.** Measured: wrap-ups in light sessions cost ~5,700 output tokens versus ~11,200 in heavy ones, and the gap survives controlling for how much work the session contained. A wrap-up written while you can still see the work is also more accurate than one reconstructed from a 275k-token session.
 
 ## Do not
 - Do not run after every task.
