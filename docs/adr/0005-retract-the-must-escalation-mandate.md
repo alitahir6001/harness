@@ -13,7 +13,7 @@ The advisor relied on a "MUST get a second opinion" rule to make the model escal
 * Enforce escalation with a deterministic hook
 
 ## Decision Outcome
-Chosen option: "retract; on demand only", because stronger wording did not close the gap (`README.md:52-57`) and an acknowledged rule is not evidence it fires (`CLAUDE.md` gotcha 3). Hook enforcement was not rejected: it is named as the real fix (`RESULT.md:17-18`) and deferred, listed as the next build after the stop-gate kill-test (`.ai/handoff.md:48`).
+Chosen option: "retract; on demand only", because stronger wording did not close the gap (`README.md:52-57`) and an acknowledged rule is not evidence it fires (`CLAUDE.md` gotcha 3). Hook enforcement was not rejected: it is named as the real fix (`RESULT.md:17-18`) and deferred, listed as the next build after the stop-gate kill-test (`.ai/handoff.md:48` at 077629d).
 
 ### Consequences
 * Good, because CLAUDE.md no longer claims behavior that was measured not to happen (`CLAUDE.md:21-22`).
