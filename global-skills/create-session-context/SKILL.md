@@ -37,7 +37,7 @@ Scaffold the **current directory** as a project root: create the `.ai/` memory f
    3. It is not a standing user preference. (Preference -> `~/.claude/CLAUDE.md`.)
    4. Breaking it costs real money, real data, or something the user cannot undo.
 
-   **Cap 8 KB, measured in bytes, not lines.** A line cap on paragraph-length entries is not a cap - one project's rules file reached 57 KB and 105 rules against a "200 line" limit, and ~70% of it had already been superseded by project skills. One sentence per rule plus a pointer; the long version lives in the skill.
+   **Cap 8 KB, measured in bytes, not lines** (paragraph-length entries make a line cap meaningless). One sentence per rule plus a pointer; the long version lives in the skill.
 
    ## Status marks
    Use these for any step or task that needs a status — in handoff's Active task section and elsewhere:
@@ -57,7 +57,7 @@ Scaffold the **current directory** as a project root: create the `.ai/` memory f
    | Made a code change | yes | - | - | - | - |
    | Hit a blocker / found a bug | yes | - | - | - | - |
    | Finished task, starting new one | yes | - | - | - | - |
-   | Task boundary / ~50% context | yes | - | - | - | - |
+   | Task boundary / long session | yes | - | - | - | - |
    | User says "add a project rule" | - | yes | - | - | - |
    | User says "park that" / "add to backlog" | - | - | yes | - | - |
    | Config change, or a measurement worth keeping | - | - | - | yes | - |
