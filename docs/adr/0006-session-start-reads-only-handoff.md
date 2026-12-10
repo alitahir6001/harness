@@ -19,4 +19,4 @@ Chosen option: "handoff only", because reading only the handoff and pulling the 
 * Bad, because a session can miss a rule it never read unless the handoff points to it (inferred from the on-demand triggers at `get-session-context/SKILL.md:19-24`).
 
 ## More Information
-Evidence: `global-skills/get-session-context/SKILL.md:16-24`; `README.md:71-74`; c3c087a (2026-10-31, this repo's `rules.md` stops prescribing the eager read). Decided 2026-09-20 in a cross-project audit; applied to this repo 2026-10-31 (`.ai/history.md:48-50`). Supersedes ADR-0003.
+Evidence: `global-skills/get-session-context/SKILL.md:16-24`; `README.md:71-74`; c3c087a (2026-10-31, this repo's `rules.md` stops prescribing the eager read). Decided 2026-09-20 in a cross-project audit; applied to this repo 2026-10-31 (`.ai/history.md`, 2026-08-12 to 2026-10-30). Supersedes ADR-0003.
