@@ -20,4 +20,4 @@ Chosen option: "own plugin repo", because duplicate installs compete: one source
 * Bad, because the snapshot looks runnable; CLAUDE.md has to warn that it is NOT what runs (`CLAUDE.md:19-20`).
 
 ## More Information
-Evidence: 9f7c1b2 (2026-08-11: deletes `.claude/agents/advisor.md`, the advisor skills and `.mcp.json`); `CLAUDE.md:19-20`; `README.md:66-67,84-91`; `.ai/history.md:58-60` (promoted to `~/.claude/`, then repackaged and the global copies deleted). Advisor design decisions are recorded in the-advisor's own ADRs. Related: ADR-0005.
+Evidence: 9f7c1b2 (2026-08-11: deletes `.claude/agents/advisor.md`, the advisor skills and `.mcp.json`); `CLAUDE.md:19-20`; `README.md:66-67,84-91`; `.ai/history.md`, 2026-08-11 session 4 (promoted to `~/.claude/`, then repackaged and the global copies deleted). Advisor design decisions are recorded in the-advisor's own ADRs. Related: ADR-0005.
