@@ -57,7 +57,7 @@ Scaffold the **current directory** as a project root: create the `.ai/` memory f
    | Made a code change | yes | - | - | - | - |
    | Hit a blocker / found a bug | yes | - | - | - | - |
    | Finished task, starting new one | yes | - | - | - | - |
-   | Task boundary / long session | yes | - | - | - | - |
+   | Task boundary / long session (`update-session-context`) | yes | propose | propose | one entry | propose |
    | User says "add a project rule" | - | yes | - | - | - |
    | User says "park that" / "add to backlog" | - | - | yes | - | - |
    | Config change, or a measurement worth keeping | - | - | - | yes | - |
@@ -108,5 +108,5 @@ Scaffold the **current directory** as a project root: create the `.ai/` memory f
 - Do not echo full file contents into chat; just list what was created.
 
 ## See also
-- `update-session-context` — rewrites `handoff.md` at a task boundary.
+- `update-session-context` — at a task boundary: rewrites `handoff.md`, logs to `history.md`, proposes edits to the rest.
 - `get-session-context` — reads these files at the start of a new session to orient on where things left off.
