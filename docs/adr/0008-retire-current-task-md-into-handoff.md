@@ -16,7 +16,7 @@ Chosen option: "fold into handoff", because the 2026-09-20 session-context chang
 
 ### Consequences
 * Good, because one startup read carries the active task.
-* Bad, because projects still on the old layout need a legacy branch: read `current-task.md` if handoff names no task (`global-skills/get-session-context/SKILL.md:23`; `global-skills/update-session-context/SKILL.md:49`).
+* Bad, because projects still on the old layout need a legacy branch: read `current-task.md` if handoff names no task (`global-skills/get-session-context/SKILL.md:23`; `global-skills/update-session-context/SKILL.md`, Step 4).
 
 ## More Information
-Evidence: 9474b93 (2026-10-31, removes this repo's `.ai/current-task.md`); `global-skills/update-session-context/SKILL.md:49`. Decided 2026-09-20; applied here 2026-10-31. Supersedes ADR-0003.
+Evidence: 9474b93 (2026-10-31, removes this repo's `.ai/current-task.md`); `global-skills/update-session-context/SKILL.md`, Step 4. Decided 2026-09-20; applied here 2026-10-31. Supersedes ADR-0003.
