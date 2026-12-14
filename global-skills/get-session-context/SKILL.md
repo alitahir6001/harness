@@ -38,4 +38,4 @@ Orient on an existing project by reading its memory files, then tell the user tw
 
 ## See also
 - `create-session-context` — scaffolds these files for a new project.
-- `update-session-context` — rewrites `handoff.md` at a task boundary.
+- `update-session-context` — at a task boundary: rewrites `handoff.md`, logs to `history.md`, proposes edits to the rest.
