@@ -27,7 +27,7 @@ and lacked the `anthropic-skills:` set.
 |---|---|---|
 | `create-session-context` | `global-skills/` (symlink), manual-only | Scaffold `.ai/` (handoff, rules, backlog) and a root CLAUDE.md |
 | `get-session-context` | `global-skills/` (symlink), manual-only | Orient a fresh session from `.ai/handoff.md` only |
-| `update-session-context` | `global-skills/` (symlink), manual-only | Rewrite `.ai/handoff.md` at a task boundary |
+| `update-session-context` | `global-skills/` (symlink), manual-only | At a task boundary: rewrite `.ai/handoff.md`, log to `.ai/history.md`, propose edits to CLAUDE.md/rules/backlog |
 | `build-skill-library` | `global-skills/` (symlink) | Author a 5-skill project library (this repo's seven came from it) |
 | `grill-me` | `~/.claude/skills/` only | Interview the user about a plan until each decision branch is resolved |
 
